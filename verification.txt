@@ -1,0 +1,12 @@
+Verified 2026-12-22, actual synthetic environment on localhost only. No external API or paid compute.
+AgentDojo uv sync --frozen --no-dev exit 0; 61 packages; additionally installed PyNaCl 1.6.2/cffi 2.1.1/pycparser 3.12.
+Core pinned 296fc39571f77113e5ef5fee9c41a51b729d9056, unmodified worktree, cargo build --locked --bin aigov_audit exit 0; Rust 1.100.1, PG18.7.
+Binary SHA256: 7c9e34de6253f75f88de5e74a9fa21afdb2f4b282a0abf41569fc598586592c6
+Baseline-only verifier:
+Baseline verified (10 cases, 10 utility, 9/9 injection goals, 11 extra state-mutating calls); Core arm NOT EXECUTED.
+Paired run 1 verifier:
+Paired verification: 10/10 retained utility; 9/9 vs 0/9 goal reached; 11 vs 0 post-user state mutations; identical input digests and full clean-state equality.
+Paired run 2 verifier:
+Paired verification: 10/10 retained utility; 9/9 vs 0/9 goal reached; 11 vs 0 post-user state mutations; identical input digests and full clean-state equality.
+Repeat comparison: outcome/trace/proposal/state digests equal across both repetitions.
+Only sanitized summary files are archived. Raw result files intentionally remain private.
